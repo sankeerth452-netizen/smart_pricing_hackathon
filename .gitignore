@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files
+data/
+dataset/
+*.csv
+*.xlsx
+
+# Model artifacts
+models/
+*.pkl
+*.pt
+*.h5
+*.joblib
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+
+outputs/
